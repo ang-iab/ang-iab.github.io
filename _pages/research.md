@@ -4,25 +4,41 @@ title: research
 permalink: /research/
 nav: true
 nav_order: 1
-description: Vision-language model reliability, visual reasoning, and targeted model repair.
+description: Multimodal foundation models, vision-language model reliability, failure discovery, and targeted model repair.
 ---
 
-## Vision-language model robustness
+## Research experience
 
-**Physical Superintelligence Lab, University of Southern California**  
-Research Assistant · June 2025–Present
+### Physical Superintelligence Lab, University of Southern California
 
-I investigate how vision-language models fail and how targeted post-training can improve their robustness and reliability. My work includes:
+Undergraduate Researcher · June 2025–Present
 
-- Developing pipelines to generate, filter, and evaluate multimodal data across visual reasoning tasks.
-- Analyzing failures in object recognition, attributes, spatial relationships, counting, and negation.
-- Applying large vision-language models and parameter-efficient fine-tuning to study targeted repair and generalization.
+I conduct research on multimodal foundation models, focusing on vision-language model reliability, reinforcement learning-based failure discovery, and visual reward modeling for robotic learning. Related work includes [Large Reward Models](https://arxiv.org/abs/2603.16065) and [FuzzingRL](https://arxiv.org/abs/2603.06600).
 
-Related work is listed on my [publications page]({{ '/publications/' | relative_url }}), including _Large Reward Models_ and _FuzzingRL_.
+## Selected research project
 
-## Microfabrication and quantum transport
+### Failure-Driven Repair of Vision-Language Models
 
-**Laboratory of Microfabrication, Institute of Physics, Chinese Academy of Sciences**  
+Independent Research · First-Author Research · June–November 2026
+
+I independently conceived and implemented a verified failure-driven repair pipeline for Qwen3-VL-8B-Instruct using minimal-pair mining, LLM-based verification, fact-grounded corrective targets, and LoRA fine-tuning with replay. This work investigates whether high repair accuracy reflects genuine improvement in visual reasoning or conceals new shortcuts and regressions.
+
+Key findings from the arXiv manuscript include:
+
+- Pair accuracy improved from 10.0% to 82.8% across five training seeds on 1,500 image-disjoint, failure-mined validation pairs, with 82.9% accuracy on a separate held-out test set.
+- Overall accuracy improved from 87.4% to 92.4% on independently labeled pairs not selected for model failure, with spatial relation accuracy rising from 66.7% to 96.8%.
+- Language shortcuts and regressions in negation and two-image reasoning were identified that repair accuracy alone failed to reveal. Targeted multi-image replay was evaluated as a mitigation strategy.
+
+**Workshop paper:** _When Repair Accuracy Misleads: Spatial Gains and Hidden Costs in a VLM_ — AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM).
+
+**arXiv version:** [_When Repair Accuracy Misleads: Training a VLM on Its Own Failures_](https://arxiv.org/abs/2611.32982).
+
+## Earlier research experience
+
+### Laboratory of Microfabrication, Institute of Physics, Chinese Academy of Sciences
+
 Research Assistant · May–August 2023
 
-I assisted with microelectronic substrate fabrication for terahertz communication devices using lift-off processes. I operated mask aligners, ICPCVD systems, and electron-beam evaporation tools, and supported ultra-low-temperature experiments and quantum transport measurements.
+I assisted with microelectronic substrate fabrication for terahertz communication devices using lift-off processes. I operated cleanroom equipment including mask aligners, ICPCVD systems, and electron-beam evaporation tools.
+
+For a complete list of papers, visit my [publications page]({{ '/publications/' | relative_url }}).

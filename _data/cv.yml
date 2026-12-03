@@ -3,13 +3,16 @@ cv:
   name: Ang Qi
   label: Applied and Computational Mathematics · USC
   email: angqi@usc.edu
+  website: https://angqi.me/
   location: Los Angeles, CA, United States
-  summary: Undergraduate researcher studying vision-language model robustness, visual
-    reasoning, and targeted model repair.
+  summary: >-
+    Undergraduate researcher studying multimodal foundation models, with a focus on
+    vision-language model reliability, reinforcement learning-based failure discovery,
+    and targeted model repair.
   sections:
     Education:
       - institution: University of Southern California
-        location: Los Angeles, CA, U.S.
+        location: Los Angeles, CA, United States
         area: Applied and Computational Mathematics
         studyType: Bachelor of Science
         start_date: 2024-08
@@ -17,7 +20,7 @@ cv:
         highlights:
           - "Expected graduation: May 2027"
           - "Minor: Computer Science"
-          - "GPA: 3.76/4.00."
+          - "GPA: 3.76/4.00"
       - institution: Beijing Royal School
         location: Beijing, China
         studyType: High School
@@ -26,37 +29,17 @@ cv:
         highlights:
           - "Unweighted GPA: 4.19/4.33 (Top 3%)"
           - "Weighted GPA: 4.74/5.0 (Top 3%)"
-    Experience:
-      - company: Physical Superintelligence Lab, University of Southern California
-        position: Research Assistant
-        location: Hybrid
-        start_date: 2025-06
-        end_date: present
-        highlights:
-          - Researched vision-language model robustness and reliability through failure
-            analysis and targeted post-training.
-          - Developed pipelines to generate, filter, and evaluate multimodal data across
-            visual reasoning tasks.
-          - Analyzed failures in object recognition, attributes, spatial relationships,
-            counting, and negation.
-          - Applied large vision-language models and parameter-efficient fine-tuning to
-            investigate targeted model repair and generalization.
-          - Contributed to ongoing research on vision-language model robustness, with
-            results being prepared for workshop submission.
-      - company: Laboratory of Microfabrication, Institute of Physics, Chinese Academy
-          of Sciences
-        position: Research Assistant
-        location: Beijing, China
-        start_date: 2023-05
-        end_date: 2023-08
-        highlights:
-          - Assisted with microelectronic substrate fabrication for terahertz communication
-            devices using lift-off processes.
-          - Operated mask aligners, ICPCVD systems, and electron-beam evaporation tools.
-          - Supported ultra-low-temperature experiments and quantum transport measurements.
     Publications:
-      - title: "Large Reward Models: Generalizable Online Robot Reward Generation with
-          Vision-Language Models"
+      - title: "When Repair Accuracy Misleads: Spatial Gains and Hidden Costs in a VLM"
+        authors:
+          - Ang Qi
+          - Yue Wang
+        publisher: AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)
+        releaseDate: "2027"
+        summary: >-
+          **Ang Qi**, Yue Wang.
+          [arXiv version: When Repair Accuracy Misleads: Training a VLM on Its Own Failures](https://arxiv.org/abs/2611.32982).
+      - title: "Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models"
         authors:
           - Yanru Wu
           - Weiduo Yuan
@@ -66,7 +49,9 @@ cv:
           - Yue Wang
         publisher: IROS 2026 AI Meets Autonomy Workshop
         releaseDate: "2026"
-        summary: Yanru Wu, Weiduo Yuan, Ang Qi, Vitor Guizilini, Jiageng Mao, Yue Wang
+        summary: >-
+          Yanru Wu, Weiduo Yuan, **Ang Qi**, Vitor Guizilini, Jiageng Mao, Yue Wang.
+          [arXiv version](https://arxiv.org/abs/2603.16065).
       - title: "FuzzingRL: Reinforcement Fuzz-Testing for Revealing VLM Failures"
         authors:
           - Jiajun Xu
@@ -77,41 +62,92 @@ cv:
           - Helen Xia
           - Vitor Campagnolo Guizilini
           - Yue Wang
-        publisher: In Submission
+        publisher: arXiv Preprint (Under Review)
         releaseDate: "2026"
-        summary: Jiajun Xu, Jiageng Mao, Ang Qi, Weiduo Yuan, Alexander Romanus, Helen
-          Xia, Vitor Campagnolo Guizilini, Yue Wang
+        url: https://arxiv.org/abs/2603.06600
+        summary: >-
+          Jiajun Xu, Jiageng Mao, **Ang Qi**, Weiduo Yuan, Alexander Romanus,
+          Helen Xia, Vitor Campagnolo Guizilini, Yue Wang.
+    Experience:
+      - company: Physical Superintelligence Lab, University of Southern California
+        position: Undergraduate Researcher
+        location: Los Angeles, CA, United States
+        start_date: 2025-06
+        end_date: present
+        highlights:
+          - >-
+            Conducted research on multimodal foundation models, focusing on vision-language
+            model reliability, reinforcement learning-based failure discovery, and visual
+            reward modeling for robotic learning.
+      - company: Laboratory of Microfabrication, Institute of Physics, Chinese Academy of Sciences
+        position: Research Assistant
+        location: Beijing, China
+        start_date: 2023-05
+        end_date: 2023-08
+        highlights:
+          - >-
+            Assisted with microelectronic substrate fabrication for terahertz communication
+            devices using lift-off processes.
+          - >-
+            Operated cleanroom equipment including mask aligners, ICPCVD systems,
+            and electron-beam evaporation tools.
+    Projects:
+      - name: Independent Research — Failure-Driven Repair of Vision-Language Models
+        summary: First-Author Research · June–November 2026
+        start_date: 2026-06
+        end_date: 2026-11
+        url: https://arxiv.org/abs/2611.32982
+        highlights:
+          - >-
+            Independently conceived and implemented a verified failure-driven repair pipeline for
+            Qwen3-VL-8B-Instruct using minimal-pair mining, LLM-based verification,
+            fact-grounded corrective targets, and LoRA fine-tuning with replay.
+          - >-
+            Improved pair accuracy on 1,500 image-disjoint, failure-mined validation pairs
+            from 10.0% to 82.8% across five training seeds and achieved 82.9% on a
+            separate held-out test set.
+          - >-
+            Improved overall accuracy from 87.4% to 92.4% on independently labeled pairs
+            not selected for model failure, with spatial relation accuracy rising from 66.7% to 96.8%.
+          - >-
+            Identified language shortcuts and regressions in negation and two-image reasoning
+            that repair accuracy alone failed to reveal, and evaluated targeted multi-image
+            replay as a mitigation strategy.
+    Honors and Awards:
+      - title: Academic Achievement Award
+        awarder: University of Southern California
+        date: "2026"
+        summary: Fall 2025, Spring 2026.
+        url: https://ahf.usc.edu/usc-awards/aaa/
+      - title: Outstanding Graduate
+        awarder: Beijing Royal School
+        date: "2024"
+        summary: Scholarship of RMB 50,000.
+      - title: High Distinction
+        awarder: Australian Science Olympiads Physics
+        date: "2022"
+        url: https://www.asi.edu.au/wp-content/uploads/2024/06/Physics-Syllabus-ASOE-ASI.pdf
     Selected Coursework:
       - label: Mathematics
-        details: "MATH-226: Calculus III; MATH-225: Linear Algebra and Linear Differential
-          Equations; MATH-407: Probability Theory; MATH-432: Applied Combinatorics;
-          MATH-408: Mathematical Statistics; MATH-430: Number Theory; MATH-458: Numerical
-          Methods (Fall 2026); MATH-446: Data Science with Python (Fall 2026)."
+        details: >-
+          MATH-226: Calculus III; MATH-225: Linear Algebra and Linear Differential Equations;
+          MATH-407: Probability Theory; MATH-432: Applied Combinatorics;
+          MATH-408: Mathematical Statistics; MATH-430: Number Theory;
+          MATH-458: Numerical Methods; MATH-467: Theory and Computational Methods for Optimization;
+          MATH-425a: Fundamental Concepts of Analysis (Spring 2027).
       - label: Computer Science
-        details: "CSCI-103: Introduction to C++; CSCI-170: Discrete Methods in Computer
-          Science; ITP-168: Introduction to MATLAB; CSCI-104: Data Structures; CSCI-270:
-          Introduction to Algorithms and Theory of Computing; CSCI-360: Artificial Intelligence:
-          Principles and Foundations; CSCI-467: Foundations of Machine Learning (Fall
-          2026); TAC-216: Applied Python (Fall 2026)."
+        details: >-
+          CSCI-103: Introduction to C++; CSCI-170: Discrete Methods in Computer Science;
+          CSCI-104: Data Structures; CSCI-270: Introduction to Algorithms and Theory of Computing;
+          CSCI-360: Artificial Intelligence: Principles and Foundations;
+          CSCI-467: Foundations of Machine Learning; CSCI-445: Foundations of Robotics (Spring 2027).
     Skills:
       - name: Programming Languages
         keywords: C++, Python, Java, MATLAB, R
       - name: Frameworks & Libraries
-        keywords: PyTorch, NumPy
-      - name: Tools & Methods
-        keywords: Git, Linux, LaTeX, PEFT/LoRA
-    Awards:
-      - title: Academic Achievement Award
-        awarder: University of Southern California
-        date: "2026"
-        summary: Fall 2025 and Spring 2026.
-      - title: Outstanding Graduate
-        awarder: Beijing Royal School
-        date: "2024"
-        summary: Scholarship of 50,000 RMB.
-      - title: High Distinction
-        awarder: Australian Science Olympiads Physics
-        date: "2022"
+        keywords: PyTorch, NumPy, pandas, Matplotlib, scikit-learn
+      - name: Tools & Technologies
+        keywords: Git, Linux, Docker, LaTeX, PEFT/LoRA
     Languages:
       - name: Mandarin
         summary: Native
